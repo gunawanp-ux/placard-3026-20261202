@@ -6,7 +6,7 @@ Writes the one-sentence museum wall card to /output/entry.txt.
 
 import os
 
-ENTRY = "Air fryer, c. 2026: a countertop box in which households blasted frozen potatoes with hot wind, convinced this was healthier than frying and entirely different from an oven."
+ENTRY = "Air fryer, c. 2026: a countertop box in which households blasted frozen potatoes with hot wind, insisting it was a health device and definitely not a small, loud oven."
 
 LIMIT = 280
 
